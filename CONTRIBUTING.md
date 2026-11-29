@@ -67,3 +67,5 @@ passing it through.
   `docs:`, `chore:`, `test:`, `refactor:`.
 - Explain **why** in the body; the diff already says what.
 - One concern per PR.
+
+As versões SemVer são criadas sozinhas a cada push em `main`; veja a seção "Versões" do README para forçar minor ou major.
